@@ -15,7 +15,7 @@ export const en = {
       pastisseria: {
         title: 'Pastisseria La Vall',
         description:
-          'Full stack web app (in progress): public product catalogue with pagination, role-protected admin panel and its own REST API, with tests on frontend and backend.',
+          'Full stack online shop for an artisan bakery, my IT Academy final project: catalogue with allergen filters, three-step checkout with a delivery calendar and a map of pickup points, and an admin dashboard with statistics. Its own REST API, tests on frontend and backend, and continuous integration with GitHub Actions.',
       },
       budget: {
         title: 'Digital services budget generator',
@@ -51,7 +51,7 @@ export const en = {
     download: 'Download PDF',
     summaryTitle: 'Profile',
     summary:
-      'Junior frontend developer with official web development training and a specialisation in React and TypeScript. I come from more than 20 years in industrial settings, working with demanding processes, responsibility and attention to detail. I learn fast and I am looking for my first opportunity as a developer in a team.',
+      'Junior frontend developer with the University Certificate in Frontend Development (React, 350 h) from IT Academy and an official professional certificate in web development. I come from more than 20 years in industrial settings, working with demanding processes, responsibility and attention to detail. I learn fast and I am looking for my first opportunity as a developer in a team.',
     experienceTitle: 'Experience',
     educationTitle: 'Education',
     skillsTitle: 'Skills',
@@ -76,7 +76,11 @@ export const en = {
       { title: 'Factory specialist', place: 'SEMAI S.L., Barcelona', period: 'June 2002 – October 2013' },
     ],
     education: [
-      { title: 'Frontend specialisation with React', place: 'IT Academy, Barcelona Activa', period: '2026' },
+      {
+        title: 'React specialisation course · Level 2: University Certificate in Frontend Development (350 h)',
+        place: 'IT Academy, Barcelona Activa',
+        period: 'November 2026',
+      },
       {
         title: 'Level 2 professional certificate: Creating and publishing web pages (480 h)',
         place: 'Grup CIEF, Barcelona · SOC course, web development with WordPress',
@@ -85,7 +89,7 @@ export const en = {
       { title: 'Intermediate VET in Electronics (first year)', place: 'Escola Sopeña Barcelona', period: '2002' },
       { title: 'Compulsory secondary education', place: 'Escola Sopeña Barcelona', period: '' },
     ],
-    other: ['Catalan and Spanish: native', 'English: basic', 'Category B driving licence', 'Available full time'],
+    other: ['Catalan and Spanish: native', 'English: basic', 'Category B driving licence', 'Available full time or part time'],
   },
   contact: {
     title: 'Contact',

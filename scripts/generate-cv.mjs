@@ -13,10 +13,11 @@ const CITY = 'Barcelona'
 const CV_PROJECTS = ['pastisseria', 'budget', 'italumni', 'movies']
 
 const browsers = [
+  process.env.CHROME_PATH,
   'C:/Program Files/Google/Chrome/Application/chrome.exe',
   'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
 ]
-const browser = browsers.find(existsSync)
+const browser = browsers.find((path) => path && existsSync(path))
 if (!browser) throw new Error('Chrome or Edge not found')
 
 const outDir = resolve('node_modules/.cache/cv')
