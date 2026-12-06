@@ -17,7 +17,7 @@ export const ca: Translations = {
       pastisseria: {
         title: 'Pastisseria La Vall',
         description:
-          "Aplicació web full stack (en desenvolupament): catàleg públic de productes amb paginació, panell d'administració protegit per rols i API REST pròpia, amb tests al frontend i al backend.",
+          "Botiga en línia full stack per a una pastisseria artesana, projecte final de l'IT Academy: catàleg amb filtres d'al·lèrgens, compra en tres passos amb calendari d'entregues i mapa de punts de recollida, i panell d'administració amb estadístiques. API REST pròpia, tests al frontend i al backend, i integració contínua amb GitHub Actions.",
       },
       budget: {
         title: 'Generador de pressupostos de serveis digitals',
@@ -53,7 +53,7 @@ export const ca: Translations = {
     download: 'Descarrega el PDF',
     summaryTitle: 'Perfil',
     summary:
-      'Desenvolupador frontend júnior amb formació oficial en desenvolupament web i especialització en React i TypeScript. Vinc de més de 20 anys en entorns industrials, on he treballat amb processos exigents, responsabilitat i atenció al detall. Aprenc ràpid i busco la meva primera oportunitat com a desenvolupador en un equip.',
+      "Desenvolupador frontend júnior amb el University Certificate in Frontend Development (React, 350 h) de l'IT Academy i un certificat de professionalitat en desenvolupament web. Vinc de més de 20 anys en entorns industrials, on he treballat amb processos exigents, responsabilitat i atenció al detall. Aprenc ràpid i busco la meva primera oportunitat com a desenvolupador en un equip.",
     experienceTitle: 'Experiència',
     educationTitle: 'Formació',
     skillsTitle: 'Coneixements tècnics',
@@ -78,7 +78,11 @@ export const ca: Translations = {
       { title: 'Especialista de fàbrica', place: 'SEMAI S.L., Barcelona', period: 'Juny 2002 – Octubre 2013' },
     ],
     education: [
-      { title: 'Especialització Frontend amb React', place: 'IT Academy, Barcelona Activa', period: '2026' },
+      {
+        title: "Curs d'especialització en React · Nivell 2: University Certificate in Frontend Development (350 h)",
+        place: 'IT Academy, Barcelona Activa',
+        period: 'Novembre 2026',
+      },
       {
         title: 'Certificat de professionalitat Nivell 2: Confecció i publicació de pàgines web (480 h)',
         place: 'Grup CIEF, Barcelona · Curs del SOC, amb desenvolupament web en WordPress',
@@ -87,7 +91,7 @@ export const ca: Translations = {
       { title: "Grau Mitjà d'Electrònica (primer curs)", place: 'Escola Sopeña Barcelona', period: '2002' },
       { title: 'Educació Secundària Obligatòria', place: 'Escola Sopeña Barcelona', period: '' },
     ],
-    other: ['Català i castellà: natiu', 'Anglès: nivell bàsic', 'Carnet de conduir B', 'Disponibilitat de jornada completa'],
+    other: ['Català i castellà: natiu', 'Anglès: nivell bàsic', 'Carnet de conduir B', 'Disponibilitat de jornada completa o mitja jornada'],
   },
   contact: {
     title: 'Contacte',

@@ -37,10 +37,12 @@ export const skillGroups = [
     items: [
       "Git",
       "GitHub",
+      "GitHub Actions",
       "Gitflow",
       "Trello",
       "ESLint",
       "Prettier",
+      "Vercel",
       "WordPress",
     ],
   },
@@ -58,8 +60,9 @@ export const projects = [
       "PostgreSQL",
       "Firebase",
       "Vitest",
+      "GitHub Actions",
     ],
-    url: "",
+    url: "https://pastisseria-la-vall.vercel.app",
     repo: "https://github.com/oriolcalicab/pastisseria-la-vall",
   },
   {
