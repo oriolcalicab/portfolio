@@ -59,6 +59,11 @@ export const en = {
     skillGroups: { frontend: 'Frontend', backend: 'Backend (entry level)', testing: 'Testing', tools: 'Tools' },
     experience: [
       {
+        title: 'Frontend developer (remote internship)',
+        place: 'ITA Wiki, IT Academy · Barcelona Activa · Vue 3, TypeScript, Vitest and Git',
+        period: 'December 2026 – Present',
+      },
+      {
         title: 'Web page designer (internship)',
         place: 'FUNDAPICA association, Barcelona',
         period: 'September 2025',

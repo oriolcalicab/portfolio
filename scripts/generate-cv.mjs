@@ -34,9 +34,9 @@ const html = (lang, t) => `<!doctype html>
 <meta charset="utf-8">
 <title>CV ${profile.name}</title>
 <style>
-  @page { size: A4; margin: 12mm 14mm; }
+  @page { size: A4; margin: 10mm 14mm; }
   * { box-sizing: border-box; }
-  body { margin: 0; color: #1d2433; font: 9.6pt/1.38 'Segoe UI', Arial, sans-serif; }
+  body { margin: 0; color: #1d2433; font: 9.4pt/1.36 'Segoe UI', Arial, sans-serif; }
   h1 { margin: 0; font-size: 21pt; line-height: 1.1; }
   h2 { margin: 9pt 0 3pt; padding-bottom: 1pt; border-bottom: 1px solid #0f6e56; color: #0f6e56; font-size: 10.5pt; }
   p { margin: 0; }

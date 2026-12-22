@@ -61,6 +61,11 @@ export const ca: Translations = {
     skillGroups: { frontend: 'Frontend', backend: 'Backend (nivell inicial)', testing: 'Testing', tools: 'Eines' },
     experience: [
       {
+        title: 'Desenvolupador frontend (pràctiques en remot)',
+        place: 'ITA Wiki, IT Academy · Barcelona Activa · Vue 3, TypeScript, Vitest i Git',
+        period: 'Desembre 2026 – Actualitat',
+      },
+      {
         title: 'Dissenyador de pàgines web (pràctiques)',
         place: 'Associació FUNDAPICA, Barcelona',
         period: 'Setembre 2025',
