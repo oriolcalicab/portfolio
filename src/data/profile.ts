@@ -92,7 +92,7 @@ export const projects = [
   {
     id: "portfolio",
     tech: ["React", "TypeScript", "React Router", "SCSS", "Vite", "Claude code"],
-    url: "https://portfolio-oriol-cali.netlify.app/",
+    url: "https://oriol-cali.netlify.app/",
     repo: "https://github.com/oriolcalicab/portfolio",
   },
   {
