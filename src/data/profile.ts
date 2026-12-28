@@ -44,6 +44,7 @@ export const skillGroups = [
       "Prettier",
       "Vercel",
       "WordPress",
+      "Figma",
     ],
   },
 ] as const;
