@@ -1,6 +1,7 @@
 export const profile = {
   name: "Oriol Calí",
   email: "oriolcalicab@gmail.com",
+  website: "https://oriol-cali.netlify.app",
   github: "https://github.com/oriolcalicab",
   linkedin: "https://www.linkedin.com/in/oriol-calí",
   // Es generen amb: npm run cv

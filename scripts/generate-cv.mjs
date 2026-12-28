@@ -29,6 +29,9 @@ const item = ({ title, place, period }) => `
     <span class="period">${period}</span>
   </div>`
 
+const link = (url) =>
+  `<a href="${encodeURI(url)}">${url.replace(/^https:\/\/(www\.)?/, '')}</a>`
+
 const html = (lang, t) => `<!doctype html>
 <html lang="${lang}">
 <meta charset="utf-8">
@@ -51,7 +54,7 @@ const html = (lang, t) => `<!doctype html>
 </style>
 <h1>${profile.name}</h1>
 <p class="role">${t.home.role}</p>
-<p class="contact">${profile.email} · ${CITY} · ${profile.github.replace('https://', '')} · ${profile.linkedin.replace('https://www.', '')}</p>
+<p class="contact">${profile.email} · ${CITY} · ${link(profile.website)} · ${link(profile.github)} · ${link(profile.linkedin)}</p>
 <h2>${t.cv.summaryTitle}</h2>
 <p>${t.cv.summary}</p>
 <h2>${t.cv.skillsTitle}</h2>
